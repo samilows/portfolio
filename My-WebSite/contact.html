@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact</title>
+
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas"></canvas>
+
+    <aside class="toolbox" id="toolbox">
+      <a class="tb-item tb-link" href="index.html"
+        ><span class="ico">🏠</span
+        ><span class="txt" data-i18n="tbHome">خانه</span></a
+      >
+      <a class="tb-item tb-link" href="about.html"
+        ><span class="ico">👤</span
+        ><span class="txt" data-i18n="tbAbout">درباره من</span></a
+      >
+      <a class="tb-item tb-link" href="projects.html"
+        ><span class="ico">🧩</span
+        ><span class="txt" data-i18n="tbProjects">پروژه‌ها</span></a
+      >
+      <a class="tb-item tb-link" href="pricing.html"
+        ><span class="ico">💳</span
+        ><span class="txt" data-i18n="tbPricing">تعرفه</span></a
+      >
+      <a class="tb-item tb-link" href="contact.html"
+        ><span class="ico">✉️</span
+        ><span class="txt" data-i18n="tbContact">تماس</span></a
+      >
+      <div class="tb-spacer"></div>
+      <button class="tb-item tb-lang" id="langBtn" type="button">
+        <span class="ico">🌐</span
+        ><span class="txt" data-i18n="langBtn">English</span>
+      </button>
+    </aside>
+
+    <main class="page">
+      <div class="page-inner">
+        <h1 class="page-title" data-i18n="contactTitle">ارتباط با من</h1>
+        <p class="page-text" data-i18n="contactText">
+          برای همکاری یا سوال، پیام بده 🙂
+        </p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="label" data-i18n="contactEmailLabel">ایمیل</span>
+            <span class="value" data-i18n="contactEmailValue"
+              >you@email.com</span
+            >
+          </div>
+          <div class="contact-item">
+            <span class="label" data-i18n="contactPhoneLabel">شماره</span>
+            <span class="value" data-i18n="contactPhoneValue"
+              >0900 000 0000</span
+            >
+          </div>
+        </div>
+
+        <a class="btn" href="mailto:you@email.com" data-i18n="contactBtn"
+          >ارسال ایمیل</a
+        >
+      </div>
+    </main>
+
+    <script src="js/core.js"></script>
+    <script src="js/pages.js"></script>
+  </body>
+</html>
